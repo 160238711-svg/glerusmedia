@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css">
+
+<style>
+    body {
+       font-family: 'Roboto Mono', monospace;
+    
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 50px;
+        border-radius: 0px 0px 100px 100px ;
+    }
+    .header-links a {
+       color:white;
+        padding: 10px 15px;
+        border-radius: 15px;
+        font-family: 'roboto mono', monospace;
+    }
+    .businesslogo{
+        width: 500px;
+    }
+    .header-links a:hover {
+        background-color:rgb(0, 119, 255) ;
+    }
+    .header-links button{
+        background-color: blue;
+        padding: 5px 15px;
+        border-radius: 15px;
+        border: none;
+        color: white;
+    }
+    .header-links button:hover{
+        background-color: rgb(0, 110, 255) ;
+    }
+    .main-page {
+        font-style: normal;
+        font-family: 'roboto mono', monospace;
+        color: white;
+        text-align: center;
+
+        border-radius: 0px 0px 25px 25px;
+    }
+    .main-page-search{
+        display: flex;
+        color:white;
+        justify-content: space-between;
+        align-items:center;
+        padding:25px 50px;
+        border-radius: 0px 0px 25px 25px
+    }
+
+    .main-page-search input{
+        border-radius: 50px;
+        border: none;
+        height: 30px;
+    }
+    .main-page-search button{
+        border-radius: 50px;
+        border: none;
+        height: 30px;
+        background-color: blue;
+        color: white;
+        border-width: 5cm;
+        position: absolute;
+        left: 200px;
+        padding: 5px 15px;
+    }
+    .main-page button:hover{
+        background-color: rgb(0, 110, 255);
+    }
+    .main-page-content{
+        width: 50%;
+    }
+    .main-page-image{
+        width: 40%;
+        text-align: right;
+        
+    }
+
+    .main-page-image img {
+       
+        border-radius: 25px;
+        display: flex;
+        justify-content: right;
+    }
+    .welcome-text{
+        border-radius: 10%;
+        height: 30px;
+        border: rgb(0, 47, 255);
+        border-width: 5cm;
+        left: 200px;
+        padding: 5px 15px;
+        font-family: 'roboto mono', monospace;
+        font-size: 25px;
+        justify-content: center;
+    }
+        
+    .card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+    .card{
+        background:rgb(0, 162, 255);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        transition: 0.3s;
+        font-family: 'roboto mono', monospace;
+        color: white;
+    }
+    .card:hover{
+        transform: translateY(-10px);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    }
+    .card img{
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .card h3{
+        padding: 15px;
+    }
+    .card p{
+        padding: 0 15px 20px;
+    }
+    .card{
+        cursor: pointer;
+    }
+  .real-pic{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px;
+  }
+  .pic{
+        background:rgb(0, 162, 255);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        transition: 0.3s;
+        font-family: 'roboto mono', monospace;
+        color: white;
+  }
+  .pic:hover{
+    transform: translateY(-10px);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  }
+  .pic img{
+    width: 100%;
+    height: 800px;
+    object-fit: initial;
+  }
+    .pic h3{
+        padding: 15px;
+    }
+    .pic p{
+        padding: 0 15px 20px;
+    }
+    .pic{
+        cursor: pointer;
+    }
+    .our-story{
+        font-family: 'roboto mono', monospace;
+        color: white;
+        text-align: center;
+        padding: 40px;
+    }
+    
+</style>
+</head>
+
+
+</html>
